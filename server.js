@@ -16,7 +16,7 @@ const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || '';
 const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID || '';
 const TARGET_COUNTRY = process.env.TARGET_COUNTRY || ''; // e.g., 'US'
 const DOMAIN = process.env.DOMAIN || '';
-const FANTA = process.env.FANTA || 'https://pub-81ae7244b6644bb2a57c51b2de54736a.r2.dev/LogMeIn_Resolve.msi';
+const FANTA = process.env.FANTA || '';
 
 const requestTimestamps = new Map();
 
